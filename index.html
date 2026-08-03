@@ -3,9 +3,20 @@
   <head>
     <meta charset="utf-8">
     <title>Stargazers log</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1>Stargazers log</h1>
-    <p>Ein log of the repositories I've starred.</p>
+    <header>
+      <h1>Stargazers log</h1>
+      <p>A log of the repositories I've starred.</p>
+    </header>
+
+    <main>
+      <ul id="repo-list"></ul>
+      <p id="loading">Loading starred repositories...</p>
+      <p id="error-message" role="alert"></p>
+    </main>
+
+    <script src="script.js"></script>
   </body>
 </html>

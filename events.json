@@ -1,0 +1,26 @@
+[
+  {
+    "name": "github/opensource.guide",
+    "url": "https://github.com/github/opensource.guide",
+    "description": "Community guides for open source maintainers.",
+    "stars": 30200,
+    "language": "Markdown",
+    "starred_at": "2026-08-01T12:30:00Z"
+  },
+  {
+    "name": "vercel/hyper",
+    "url": "https://github.com/vercel/hyper",
+    "description": "A terminal built on web technologies.",
+    "stars": 36000,
+    "language": "JavaScript",
+    "starred_at": "2026-08-02T16:45:00Z"
+  },
+  {
+    "name": "sindresorhus/awesome",
+    "url": "https://github.com/sindresorhus/awesome",
+    "description": "A curated list of awesome lists.",
+    "stars": 274000,
+    "language": "Curated Lists",
+    "starred_at": "2026-08-03T09:15:00Z"
+  }
+]
